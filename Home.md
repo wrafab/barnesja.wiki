@@ -1,1 +1,2 @@
-Greetings, my name is Jack Barnes.  I'm from Hudson, Ohio, but I was born in Miami Florida.  I was in the introductory digital fab class in the fall semester and I am continuing with this advanced class.  I hope to further my skills and learn more in depth about the maker space and what I can do with it.
+Greetings, my name is Jack Barnes.  I'm from Hudson, Ohio, but I was born in Miami, Florida.  I was in the introductory digital fab class in the fall semester and I am continuing with this advanced class.  I hope to further my skills and learn more in depth about the maker space and what I can do with it.
+![3D](https://3dprint.com/wp-content/uploads/2015/07/311.png)
