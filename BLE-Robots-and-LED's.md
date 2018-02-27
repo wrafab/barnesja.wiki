@@ -3,3 +3,5 @@
 ![](https://github.com/wrafab/barnesja/blob/master/robo.jpg)
 ![](https://github.com/wrafab/barnesja/blob/master/robo2.jpg)
 ![](https://github.com/wrafab/barnesja/blob/master/robo3.jpg)
+### After we completed the robots, we moved on to LED projects.  We made a variety of things that are shown below.  The hardest part of this process was wiring the projects, because some parts were very close together and had to be worked with delicately.
+![](https://github.com/wrafab/barnesja/blob/master/sold.jpg)
