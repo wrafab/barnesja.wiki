@@ -14,3 +14,5 @@ Sign top
 Visualizer LEDs
 ![](https://github.com/wrafab/barnesja/blob/master/visu2.jpg)
 Visualizer board
+### Below are the NeoPixel goggles that I made as well
+![](https://github.com/wrafab/barnesja/blob/master/IMG-1215_opt.jpg)
