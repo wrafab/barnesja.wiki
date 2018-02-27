@@ -1,2 +1,4 @@
 # Soldering and Bluetooth
 ### Soldering is the process of attaching a wire or a component to a board by melting tin wire and using it as a "glue" to hold the parts together while completing a circuit.  I have already had experience with soldering so this was not very difficult for me.  Occasionally, I would have a bit too much solder, but I did not ruin any parts, nor did I struggle that much with through hole soldering in general.  Surface mount was a different story.  I found it much more difficult to do surface mount because I could not figure out a good system for doing it like I had figured out for through hole.  I was able to attach a few things to the surface mount board, but I was unsatisfied with the outcome.  The pictures of my projects are shown below.
+![](sold.jpg)
+![](sold2.jpg)
