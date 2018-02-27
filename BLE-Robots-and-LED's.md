@@ -4,4 +4,13 @@
 ![](https://github.com/wrafab/barnesja/blob/master/robo2.jpg)
 ![](https://github.com/wrafab/barnesja/blob/master/robo3.jpg)
 ### After we completed the robots, we moved on to LED projects.  We made a variety of things that are shown below.  The hardest part of this process was wiring the projects, because some parts were very close together and had to be worked with delicately.
-![](https://github.com/wrafab/barnesja/blob/master/sold.jpg)
+### One project was an LED sign with my name on it.  Using CorelDraw I designed the face of my sign, mirored it, and used the laser printer to raster the design on the acrylic.
+![](https://github.com/wrafab/barnesja/blob/master/signn.jpg)
+Sign front
+![](https://github.com/wrafab/barnesja/blob/master/signn2.jpg)
+Sign top
+### Another project was an LED sound visualizer.  The louder the sound it detected, the more LEDs lit up.  I worked with Arland on this and we made one that was larger than most.
+![](https://github.com/wrafab/barnesja/blob/master/visu.jpg)
+Visualizer LEDs
+![](https://github.com/wrafab/barnesja/blob/master/visu2.jpg)
+Visualizer board
