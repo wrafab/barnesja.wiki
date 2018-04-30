@@ -1,3 +1,3 @@
 # Sublimation
 ### For my sublimation project I made a hoodie with a number 88 on it.  The 88 is for an inside joke with the baseball team involving Dale Earnhardt Jr.  The process was fairly easy. I foundnd the image, put it in a CorelDraw project, scaled it, printed it on the special paper, taped it to the shirt, and heat pressed it.  The final project is shown below.
-![](https://github.com/wrafab/barnesja/blob/master/dale.jpg)
+![](https://github.com/wrafab/barnesja/blob/master/yad.jpg)
