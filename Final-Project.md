@@ -4,4 +4,3 @@
 ### Completed vented board
 ![](https://github.com/wrafab/barnesja/blob/master/finproled.jpg)
 ### LEDs
-# LEDs
