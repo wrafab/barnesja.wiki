@@ -1,4 +1,4 @@
 # Clock Project
-### This week we made our own clocks.  While we did not make the actually mechanical part of the clock, we did make the clock face.  I started by cutting out a circle 12 inches in diameter out of 1/8 inch wood.  I then engraved the numbers 12, 3, 6, and 9 onto the face along with a design in the middle.  I taped over the design in the middle in order to paint the rest of it blue with a hint of gold.  The paint bled through a little bit, but I am still happy with the result.  The pictures below show the result.
+### This week we made our own clocks.  While we did not make the actually mechanical part of the clock, but we did make the clock face.  I started by cutting out a circle 12 inches in diameter out of 1/8 inch wood.  I then engraved the numbers 12, 3, 6, and 9 onto the face along with a design in the middle.  I taped over the design in the middle in order to paint the rest of it blue with brushes of gold.  The paint bled through a little bit, but I am still happy with the result.  The pictures below show the result.
 ![](https://github.com/wrafab/barnesja/blob/master/cp2.jpg)
 ![](https://github.com/wrafab/barnesja/blob/master/cp.jpg)
